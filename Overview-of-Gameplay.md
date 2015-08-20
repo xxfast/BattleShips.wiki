@@ -5,6 +5,7 @@ Battleships is a turn based game, where each player gets to place their battle s
 # Target platform
 
 ![](https://wwwimages2.adobe.com/downloadcenter/singlepage/live/images/flash_windows.gif)
+
 Game is to be developed using Flash and to be run on web platform 
 
 # Visual style
