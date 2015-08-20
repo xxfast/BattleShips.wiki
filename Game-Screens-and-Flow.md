@@ -9,5 +9,6 @@ The instructions page
 In game and options to arrange the ships as shown below
 ![](Images/game screen.png)
 
-
+in game playing area
+![](Images/Capture2.PNG)
 
