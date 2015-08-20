@@ -8,7 +8,9 @@ Images required:
 * Ships (different Sizes)
 * Game Background
 * Tiles
+* Mute button
+* Help button
 
 Sounds required:
-* Explosion
-* Splash
+* Explosion (Hit)
+* Splash (Miss)
