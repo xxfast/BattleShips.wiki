@@ -5,7 +5,7 @@ When all of the cells of your ship occupies have been hit, the ship will be sunk
 
 **Rules**
 
-Only one turn at time is allowed for a player even if the cell he had selected matches the enemies ship coordinate. Thereafter the player has to guess whether the enemies ship is located horizontally or vertically and play his next move. As soon as all of one player's ships have been sunk, the game ends.
+Only one turn at time is allowed for a player even if the cell he had selected matches the enemies ship coordinate. Thereafter the player has to guess whether the enemies ship is located horizontally or vertically and play his next move. As soon as all of one player's ships have been hit and sunk, the game ends.
 
 
 
